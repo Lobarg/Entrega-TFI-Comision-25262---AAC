@@ -1,13 +1,13 @@
 # Entrega-TFI-Comision-25262---AAC
 Comision 25262 - Trabajo Final Integrador -  Adriana A. Cruz - DNI 26689598
 
-# 📊 Proyecto Final Data Analytics: Análisis de Rendimiento Comercial y ROI de Marketing
+# Proyecto Final Data Analytics: Análisis de Rendimiento Comercial y ROI de Marketing
 
 Este repositorio contiene el análisis completo de datos de ventas, marketing y clientes de 2024, desarrollado como el Proyecto Final de Python para Data Analytics. El objetivo principal es evaluar el comportamiento comercial, medir la rentabilidad de las campañas de marketing (ROI) y generar *insights* para la toma de decisiones estratégicas.
 
 ---
 
-## 🎯 Hallazgos Ejecutivos (Key Insights)
+##  Hallazgos (Key Insights)
 
 * **Catálogo Equilibrado y de Bajo Riesgo:** La contribución de ingresos está distribuida de manera casi idéntica entre las tres categorías principales (Electrodomésticos, Electrónica, Decoración), asegurando una base de ingresos estable.
 * **ROI de Marketing Elevado:** Los costos de las campañas son extremadamente bajos en relación con los ingresos que generan, produciendo una Ganancia Diaria Neta (Net Index) que es **más del doble** que la de las ventas sin campaña.
@@ -16,7 +16,7 @@ Este repositorio contiene el análisis completo de datos de ventas, marketing y 
 
 ---
 
-## ⚙️ Estructura del Proyecto
+##  Estructura del Proyecto
 
 El análisis se lleva a cabo en el *notebook* principal (`CRUZ_ADRIANA_TFI.ipynb`), que sigue una metodología de 4 etapas (ETL, Análisis Cuantitativo, Visualización).
 
@@ -31,7 +31,7 @@ En el ZIP
 
 ---
 
-## 📊 Metodología y Trazabilidad (Índice de Contenido)
+##  Metodología y Trazabilidad (Índice de Contenido)
 
 El flujo de trabajo refleja la ejecución secuencial de las actividades originales, ajustadas para el uso eficiente de Pandas.
 
@@ -53,6 +53,7 @@ El flujo de trabajo refleja la ejecución secuencial de las actividades original
 ### ETAPA 3 — ANÁLISIS ESTADÍSTICO Y CONSOLIDACIÓN
 
 * Actividad 3.1 – Estadística descriptiva: Medidas de tendencia central y dispersión.
+* Actividad 3.2 - Análisis Exploratorio de Datos (EDA)
 * Actividad 3.3 – Correlación: Análisis de relación entre Precio y Cantidad.
 * Actividad 3.4 – Consolidación de datos: Guardado de los datasets finales.
 
